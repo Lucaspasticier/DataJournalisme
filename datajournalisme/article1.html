@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Accros aux notifications</title>
+
+      <!-- Import des graphiques Google -->
+  <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+  <script type="text/javascript">
+    google.charts.load('current', {'packages':['bar']});
+    google.charts.setOnLoadCallback(drawAllCharts);
+
+    function drawAllCharts() {
+        drawGraph3();
+        drawGraph4();
+    }
+
+    // Graph 3 : Temps quotidien passé sur le téléphone
+    function drawGraph3() {
+        var data = google.visualization.arrayToDataTable([
+            ['Année', 'Adolescents', 'Adultes', 'Seniors'],
+            ['2018', 3.45, 3.25, 2],
+            ['2023', 4.67, 3.25, 2]
+        ]);
+
+        var options = {
+            chart: {
+                title: 'Évolution du temps quotidien passé sur le téléphone selon l’âge',
+                subtitle: 'Comparaison entre 2018 et 2023 (en heures/jour)'
+            },
+            bars: 'vertical',
+            height: 400,
+            colors: ['#D0B8AC', '#B89C8C', '#9C8A7A']
+        };
+
+        var chart = new google.charts.Bar(document.getElementById('chart_div'));
+        chart.draw(data, google.charts.Bar.convertOptions(options));
+    }
+
+    // Graph 4 : Comparatif des addictions
+    function drawGraph4() {
+        var data = google.visualization.arrayToDataTable([
+            ['Type d\'addiction', 'Pourcentage'],
+            ['Dépendance numérique', 55],
+            ['Jeux d\'argent', 55],
+            ['Alcool', 45]
+        ]);
+
+        var options = {
+            chart: {
+                title: 'Comparatif des addictions chez les jeunes',
+                subtitle: 'Source : MédecinDirect (2025)'
+            },
+            bars: 'vertical',
+            height: 400,
+            colors: ['#A97463']
+        };
+
+        var chart = new google.charts.Bar(document.getElementById('addiction_chart'));
+        chart.draw(data, google.charts.Bar.convertOptions(options));
+    }
+  </script>
+</head>
+
+<body>
+
+    <header class="article-header">
+        <!-- <img src="img/article1.jpg" alt="Image de couverture"> !-->
+        <div class="overlay">
+            <h1>Accros aux notifications : comment nos téléphones prennent le contrôle de nos pensées </h1>
+                <h2 style="font-weight:normal" >Entre dopamine, FOMO et algorithmes, nos smartphones façonnent nos comportements.</h2>
+        </div>
+    </header>
+
+    <main class="article-content">
+
+        <a href="index.html" class="button">← Retour à l’accueil</a>
+
+        <article>
+            <br>
+
+            <p>Nous consultons en moyenne notre téléphone <strong>221 fois par jour</strong>, soit près d’une fois toutes les quatre minutes. 
+            Ce geste, devenu réflexe, en dit long sur notre époque : celle de la connexion permanente, où l’attention devient une ressource rare et précieuse. 
+            Entre dopamine, notifications et peur de manquer, nos smartphones façonnent désormais nos comportements… et notre manière de penser.</p>
+
+            <br>
+            
+            <h2>La nomophobie, nouvelle peur du siècle</h2>
+
+            <p><strong>77 % des jeunes de 18 à 24 ans</strong> déclarent ressentir de l’anxiété lorsqu’ils sont séparés de leur téléphone. 
+            Ce phénomène, appelé <a href="https://www.lmde.fr/blog/sante-bien-etre/la-nomophobie-cest-quoi/#:~:text=%23Sommeil-,La%20nomophobie%2C%20qu'est%2Dce%20que%20c'est,impossibilit%C3%A9%20de%20s'en%20servir." target="_blank">nomophobie</a>, 
+            combine l’angoisse du manque et la peur de disparaître du regard des autres. 
+            Le smartphone n’est plus seulement un outil : il est devenu une extension de soi, un objet qui structure notre rapport au monde.</p>
+
+            <p>Selon une étude de la LMDE (La Mutuelle des Étudiants), 
+            cette angoisse entraîne des symptômes proches de ceux d’un sevrage : agitation, stress, perte de concentration. 
+            Comme si l’absence de réseau équivalait à une perte d’identité.</p>
+
+            <br>
+            
+            <h2>Des écrans toujours plus présents</h2>
+
+            <p>Les chiffres confirment l’ampleur du phénomène. En 2023, les adolescents passent en moyenne <strong>4h40 par jour</strong> sur leur téléphone, 
+            soit <strong>35 % de plus qu’en 2018</strong> (<a href="https://fr.statista.com/statistiques/1277013/temps-quotidien-adolescents-telephone-france/" target="_blank">source : Statista</a>). 
+            Les adultes actifs atteignent 3h15, et même les seniors y consacrent plus de 2h quotidiennes.</p>
+
+            <p>Le téléphone s’invite partout : au travail, à table, dans les transports, jusque dans nos rêves. 
+            Cette disponibilité permanente érode notre capacité d’attention : selon une <a href="https://www.nature.com/articles/s41586-023-06312-z" target="_blank">étude publiée dans Nature (2023)</a>, 
+            la simple présence d’un smartphone réduit nos performances cognitives de 10 % à 20 %.</p>
+
+            <div id="chart_div" style="width: 100%; max-width: 800px; margin: 2rem auto;"></div>
+
+            <br>
+            
+            <h2>Une addiction moderne</h2>
+
+            <p>D’après <a href="https://www.medecindirect.fr/blog/addiction-telephone-portable" target="_blank">MédecinDirect</a>, 
+            <strong>50 à 60 % des jeunes</strong> présentent un risque de dépendance numérique. 
+            Le taux est comparable à celui observé pour les jeux d’argent (55 %) ou l’alcool (45 %). 
+            En <a href="https://www.lemonde.fr/international/article/2025/01/09/coree-du-sud-les-centres-de-desintoxication-numerique-face-a-l-epidemie-d-addiction-aux-ecrans_6213549_3210.html" target="_blank">Corée du Sud</a>, 
+            on compte déjà plus de 50 centres de désintoxication numérique, fréquentés à 80 % par des adolescents.</p>
+
+            <p>Cette dépendance, dite “comportementale”, agit sur les mêmes circuits neurologiques que les drogues. 
+            Chaque notification déclenche une mini-récompense dopaminergique, renforçant le besoin de vérifier son écran encore et encore.</p>
+
+            <div id="addiction_chart" style="width: 100%; max-width: 800px; margin: 2rem auto;"></div>
+
+            <br>
+            
+            <h2>Vers une déconnexion consciente</h2>
+
+            <p>La dépendance au téléphone n’est pas qu’une question de technologie, mais de psychologie collective. 
+            Elle révèle notre besoin d’être en lien, validé, informé – parfois jusqu’à l’excès.</p>
+
+            <p>Apprendre à se déconnecter, ce n’est pas renoncer au progrès : c’est reprendre le contrôle de notre attention, 
+            <strong>la ressource la plus précieuse de notre temps</strong>.</p>
+
+            <p>Alors que nous devenons les gardiens volontaires de notre propre cage numérique, 
+            la vraie liberté pourrait bien être celle de pouvoir poser son téléphone… <em>sans angoisse.</em></p>
+        </article>
+
+    </main>
+
+    <footer>
+        Un projet de datajournalisme réalisé par Mélannie Moreau et Lucas Pasticier, étudiants de MMI Bordeaux.
+    </footer>
+
+</body>
+</html>

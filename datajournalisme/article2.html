@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L’info à portée de pouce : quand les réseaux réécrivent la vérité</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Google Charts -->
+  <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+  <script type="text/javascript">
+    // Graphique 1 — Usage des réseaux sociaux pour s’informer
+    google.charts.load('current', {'packages':['bar']});
+    google.charts.setOnLoadCallback(drawChart);
+
+    function drawChart() {
+      var data = google.visualization.arrayToDataTable([
+        ['Années', '15-24 ans', '25-34 ans', '35-49 ans'],
+        ['2000', 5, 3, 2],
+        ['2005', 15, 10, 5],
+        ['2010', 35, 25, 15],
+        ['2015', 60, 45, 32],
+        ['2020', 82, 65, 40],
+        ['2025', 89, 65, 32],
+      ]);
+
+      var options = {
+        chart: {
+          title: 'Évolution de l’usage des réseaux sociaux pour s’informer (%)',
+        },
+        colors: ['#D0B8AC', '#F3D8C7', '#B89C8A']
+      };
+
+      var chart = new google.charts.Bar(document.getElementById('chart1'));
+      chart.draw(data, google.charts.Bar.convertOptions(options));
+    }
+
+    // Graphique 2 — Croyance aux groupes secrets par pays
+    google.charts.setOnLoadCallback(drawStuff);
+
+    function drawStuff() {
+      var data = new google.visualization.arrayToDataTable([
+        ['Pays', 'Pourcentage'],
+        ["Japon", 19],
+        ["Danemark", 20],
+        ["Suède", 23],
+        ["Nigeria", 78],
+        ['Afrique du Sud', 68]
+      ]);
+
+      var options = {
+        legend: { position: 'none' },
+        chart: {
+          title: 'Croyance aux groupes secrets par pays (%)',
+          subtitle: 'Données issues d’une étude menée dans 25 pays par UNICEF / Ipsos (2021).'
+        },
+        axes: {
+          x: { 0: { side: 'top', label: '' } }
+        },
+        bar: { groupWidth: "90%" },
+        colors: ['#D0B8AC']
+      };
+
+      var chart = new google.charts.Bar(document.getElementById('chart2'));
+      chart.draw(data, google.charts.Bar.convertOptions(options));
+    };
+  </script>
+</head>
+
+<body>
+  <header class="article-header">
+    <div class="overlay">
+      <h1>L’info à portée de pouce : quand les réseaux réécrivent la vérité</h1>
+      <p class="subtitle">Entre vitesse, algorithmes et fake news, les réseaux transforment notre rapport à la vérité.</p>
+    </div>
+  </header>
+
+  <main class="article-content">
+    <a href="index.html" class="button retour">← Retour à l’accueil</a>
+
+    <article>
+      <p>À la base, les réseaux sociaux, c’était juste pour liker des photos de chats. Aujourd’hui, c’est devenu la première source d’information pour une génération entière. 
+      Selon le <a href="https://reutersinstitute.politics.ox.ac.uk/" target="_blank">Reuters Institute (2024)</a>, 
+      <strong>72 % des gens</strong> lisent les actualités sur leur smartphone. 
+      Chez les 18-24 ans, on atteint <strong>89 %</strong>, tandis que les plus de 55 ans restent attachés à leur JT et leur café.</p>
+
+      <p>Et forcément, quand <strong>65 % des 18-34 ans</strong> s’informent via Instagram, TikTok ou X, le paysage médiatique change. 
+      L’info débarque entre une recette de pâtes et un mème de chat dépressif. Pratique ? Oui. Fiable ? Pas toujours.</p>
+
+      <!-- Graphique 1 -->
+        <div id="chart1" style="width: 100%; max-width: 800px; height: 500px; margin: 2rem auto;"></div>
+
+        <br>
+
+      <h2>Le revers de la médaille : la désinformation</h2>
+      <p>Derrière cette facilité d’accès, un risque grandit : celui de la désinformation. 
+      En France, <strong>38 % des internautes</strong> reconnaissent avoir déjà partagé une fausse information 
+      (<a href="https://europa.eu/eurobarometer/surveys/detail/2488" target="_blank">Eurobarometer</a>), 
+      et <strong>51 % des jeunes</strong> admettent avoir cru à une fake news 
+      (<a href="https://www.ipsos.com/" target="_blank">Ipsos</a>).
+      Même les plus de 60 ans ne sont pas épargnés : ils sont 22 % à s’être fait avoir.</p>
+
+      <p>Les algorithmes amplifient le problème : ils te montrent ce que tu veux voir. 
+      Résultat, tu peux vite tomber dans une théorie du complot — comme <strong>27 % des utilisateurs TikTok</strong> 
+      (<a href="https://www.ofcom.org.uk/" target="_blank">Ofcom, 2021</a>).</p>
+
+      <!-- Graphique 2 -->
+      <div id="chart2" style="width: 100%; max-width: 800px; height: 400px; margin: 2rem auto;"></div>
+
+      <br>
+      
+      <h2>Un phénomène mondial</h2>
+      <p>Selon le <a href="https://www.pewresearch.org/" target="_blank">Pew Research Center (2024)</a>, 
+      15 % des 18-29 ans croient à au moins une théorie conspirationniste. 
+      Une étude menée dans 25 pays révèle même que la croyance en un “groupe secret contrôlant le monde” 
+      varie de 19 % au Japon à 78 % au Nigeria 
+      (<a href="https://www.unicef.org/" target="_blank">UNICEF / Ipsos, 2021</a>).</p>
+
+      <h2>Scrolle, mais garde ton esprit critique</h2>
+      <p>Les réseaux sociaux informent plus vite que n’importe quel journal, mais ils peuvent aussi nous enfermer 
+      dans un flux de contenus biaisés. La vraie compétence numérique aujourd’hui, 
+      c’est de savoir distinguer le vrai du faux, 
+      l’information du divertissement. 
+      En bref : scrolle, mais garde ton esprit critique.</p>
+    </article>
+  </main>
+
+  <footer>
+    Un projet de datajournalisme réalisé par Mélannie Moreau et Lucas Pasticier, étudiants de MMI Bordeaux.
+  </footer>
+</body>
+</html>

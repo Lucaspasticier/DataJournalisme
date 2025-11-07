@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    background-color: #EFE5DC;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #D0B8AC;
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+header h2 {
+    font-weight: 400;
+    font-size: 1.2rem;
+    color: #f8f8f8;
+}
+
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 30px;
+
+}
+
+.accueil {
+    background-color: #dec9be;
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    transition: transform 0.2s ease;
+    max-width: 400px; 
+    text-align: center;  
+
+}
+
+.accueil:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px #4a2c2a(0,0,0,0.1);
+}
+
+h3 {
+    margin-top: 0;
+}
+
+a.button {
+    display: inline-block;
+    margin-top: 1rem;
+    background-color: #D0B8AC;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+a{
+    color: #6B4F4B; /* marron doux, tu peux ajuster vers #5C4033 si tu veux plus foncé */
+    transition: color 0.2s ease;
+}
+
+a.button:hover {
+    background-color: #bda196;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    font-size: 0.9rem;
+    background-color: #1f1f1f;
+    color:#EFE5DC;
+}
+
+/* --- GRAPHIQUES --- */
+
+.chart-container {
+    background-color: #F3D8C7;
+    border-radius: 16px;
+    padding: 1.5rem;
+    margin: 3rem auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    max-width: 850px;
+    text-align: center;
+}
+
+.chart-container h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #4a2c2a;
+    margin-bottom: 1rem;
+    border-left: 4px solid #D0B8AC;
+    padding-left: 0.8rem;
+    text-align: left;
+}
+
+.chart-box {
+    width: 100%;
+    height: 450px;
+    margin-top: 1rem;
+}
+
+/* Harmonisation des liens */
+a {
+    color: #8B5E3C;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #5C3B24;
+}
+
+/* Bouton retour (si besoin d’un rappel visuel ici aussi) */
+.button {
+    display: inline-block;
+    background-color: #D0B8AC;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.button:hover {
+    background-color: #bda196;
+}
